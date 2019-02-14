@@ -34,20 +34,32 @@ O intuito de se realizar um Dojo Tec é a diversão. Desafiar programadores com 
 
 O Dojo não é uma competição sobre quem resolve o problema mais rápido, ou qual solução é melhor implementada.
 
-Obviamente o conhecimento obtido durante a execução do Dojo Tec é utilizado pelos programadores nas tarefas de seu dia a dia, o que faz com que a qualidade do trabalho “real” produzido também aumente, de forma indireta, com a realização de Dojo Tecs.
-Ambiente
+Obviamente o conhecimento obtido durante a execução do Dojo Tec é utilizado pelos Técnicos nas tarefas de seu dia a dia, o que faz com que a qualidade do trabalho “real” produzido também aumente, de forma indireta, com a realização de Dojo Tecs.
 
-O ambiente e fundamental para que a realização do Dojo Tec seja bem sucedida. De acordo com o formato escolhido é necessário possuir a quantidade de computadores compatível com a quantidade de duplas que irão codificar. Também pode ser interessante a existência de um projetor, para que todos possam visualizar os códigos.
+### Ambiente
 
-Alimentação também é importante, afinal programador feliz é programador alimentado.
+O ambiente e fundamental para que a realização do Dojo Tec seja bem sucedida. 
 
-É importante propiciar um ambiente que seja confortável a todos os participantes. Para tanto, é indispensável conhecer a quantidade (que pode até ser limitada através de inscrições) como também alguns gostos particulares que podem influenciar (restrições alimentares, idioma, etc).
-Valores
+De acordo com o formato escolhido é necessário possuir a quantidade de equipamentos compatível com a quantidade de duplas que irão trabalhar. 
+
+Também pode ser interessante a existência de um projetor, para que todos possam visualizar os códigos.
+
+Alimentação (Coffe Break) também é importante, afinal técnico feliz é técnico alimentado.
+
+É importante propiciar um ambiente que seja confortável a todos os participantes. 
+
+Para tanto, é indispensável conhecer a quantidade (que pode até ser limitada através de inscrições) como também alguns gostos particulares que podem influenciar (restrições alimentares, idioma, etc).
+
+### Valores
 
 A realização de um Dojo Tec bem sucedido depende e fortalece alguns valores em todos os profissionais envolvidos. Entre eles, podemos destacar alguns:
 
-    Cooperação: A solução para o problema proposto é construída com a cooperação de todos os participantes, o que cria um ambiente colaborativo;
-    Participação: Todos os participantes participam da resolução do problema, o que cria um sentimento de igualdade entre todos os envolvidos. Não existem opiniões mais “importantes”;
-    Coragem: É necessário coragem para sair da zona de conforto e enfrentar um desafio. O ambiente do Dojo Tec propicia que todos desenvolvam essa característica, trabalhando em projetos que permitem que aconteçam erros, sem estar diretamente envolvido na rotina normal de um projeto (prazo, custo, etc);
-    Respeito: Todos os participantes devem respeitar a solução proposta pelos demais, mesmo conhecendo maneiras diferentes de resolver o problema. Como o intuito é aprender, o respeito pelo tempo de cada participante é fundamental;
-    Simplicidade: O Dojo Tec serve para compartilhar conhecimentos e experiências entre os participantes. Como cada participante pode estar em um nível técnico diferente, é importante que seja mantida a simplicidade tanto no problema composto como na solução implementada, de forma que todos consigam entender exatamente o que está sendo feito.
+* Cooperação: A solução para o problema proposto é construída com a cooperação de todos os participantes, o que cria um ambiente colaborativo;
+
+* Participação: Todos os participantes participam da resolução do problema, o que cria um sentimento de igualdade entre todos os envolvidos. Não existem opiniões mais “importantes”;
+
+* Coragem: É necessário coragem para sair da zona de conforto e enfrentar um desafio. O ambiente do Dojo Tec propicia que todos desenvolvam essa característica, trabalhando em projetos que permitem que aconteçam erros, sem estar diretamente envolvido na rotina normal de um projeto (prazo, custo, etc);
+
+* Respeito: Todos os participantes devem respeitar a solução proposta pelos demais, mesmo conhecendo maneiras diferentes de resolver o problema. Como o intuito é aprender, o respeito pelo tempo de cada participante é fundamental;
+
+* Simplicidade: O Dojo Tec serve para compartilhar conhecimentos e experiências entre os participantes. Como cada participante pode estar em um nível técnico diferente, é importante que seja mantida a simplicidade tanto no problema composto como na solução implementada, de forma que todos consigam entender exatamente o que está sendo feito.
