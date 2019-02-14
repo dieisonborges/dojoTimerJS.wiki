@@ -54,12 +54,26 @@ Para tanto, é indispensável conhecer a quantidade (que pode até ser limitada 
 
 A realização de um Dojo Tec bem sucedido depende e fortalece alguns valores em todos os profissionais envolvidos. Entre eles, podemos destacar alguns:
 
-* Cooperação: A solução para o problema proposto é construída com a cooperação de todos os participantes, o que cria um ambiente colaborativo;
+* **Cooperação**: A solução para o problema proposto é construída com a cooperação de todos os participantes, o que cria um ambiente colaborativo;
 
-* Participação: Todos os participantes participam da resolução do problema, o que cria um sentimento de igualdade entre todos os envolvidos. Não existem opiniões mais “importantes”;
+* **Participação**: Todos os participantes participam da resolução do problema, o que cria um sentimento de igualdade entre todos os envolvidos. Não existem opiniões mais “importantes”;
 
-* Coragem: É necessário coragem para sair da zona de conforto e enfrentar um desafio. O ambiente do Dojo Tec propicia que todos desenvolvam essa característica, trabalhando em projetos que permitem que aconteçam erros, sem estar diretamente envolvido na rotina normal de um projeto (prazo, custo, etc);
+* **Coragem**: É necessário coragem para sair da zona de conforto e enfrentar um desafio. O ambiente do Dojo Tec propicia que todos desenvolvam essa característica, trabalhando em projetos que permitem que aconteçam erros, sem estar diretamente envolvido na rotina normal de um projeto (prazo, custo, etc);
 
-* Respeito: Todos os participantes devem respeitar a solução proposta pelos demais, mesmo conhecendo maneiras diferentes de resolver o problema. Como o intuito é aprender, o respeito pelo tempo de cada participante é fundamental;
+* **Respeito**: Todos os participantes devem respeitar a solução proposta pelos demais, mesmo conhecendo maneiras diferentes de resolver o problema. Como o intuito é aprender, o respeito pelo tempo de cada participante é fundamental;
 
-* Simplicidade: O Dojo Tec serve para compartilhar conhecimentos e experiências entre os participantes. Como cada participante pode estar em um nível técnico diferente, é importante que seja mantida a simplicidade tanto no problema composto como na solução implementada, de forma que todos consigam entender exatamente o que está sendo feito.
+* **Simplicidade**: O Dojo Tec serve para compartilhar conhecimentos e experiências entre os participantes. Como cada participante pode estar em um nível técnico diferente, é importante que seja mantida a simplicidade tanto no problema composto como na solução implementada, de forma que todos consigam entender exatamente o que está sendo feito.
+
+### Retrospectiva
+
+Ao final do Dojo Tec, normalmente, os participantes realizam uma retrospectiva do evento.
+
+Nessa retrospectiva, que pode ser realizada utilizando diversas técnicas, de maneira geral são respondidas três perguntas básicas:
+
+*     O que aprendemos com o Dojo Tec de hoje;
+*     O que podemos melhorar para a realização dos próximos Dojo Tecs;
+*     O que devemos continuar fazendo nos próximos Dojo Tecs.
+
+A retrospectiva é extremamente importante, pois condensa todo o aprendizado do Dojo Tec.
+
+Alguns times costumam registrar os Dojo Tecs realizados (através de filmagens, atas, etc) para consultas futuras. Essa é uma prática extremamente interessante, pois permite que o aprendizado seja compartilhado por mais pessoas mesmo após a realização do Dojo Tec.
