@@ -70,9 +70,9 @@ Ao final do Dojo Tec, normalmente, os participantes realizam uma retrospectiva d
 
 Nessa retrospectiva, que pode ser realizada utilizando diversas técnicas, de maneira geral são respondidas três perguntas básicas:
 
-*     O que aprendemos com o Dojo Tec de hoje;
-*     O que podemos melhorar para a realização dos próximos Dojo Tecs;
-*     O que devemos continuar fazendo nos próximos Dojo Tecs.
+* O que aprendemos com o Dojo Tec de hoje;
+* O que podemos melhorar para a realização dos próximos Dojo Tecs;
+* O que devemos continuar fazendo nos próximos Dojo Tecs.
 
 A retrospectiva é extremamente importante, pois condensa todo o aprendizado do Dojo Tec.
 
